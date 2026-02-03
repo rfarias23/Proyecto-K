@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "user": "root",
+  "password": "admin",
+  "database": "mayor",
+  "refresh_interval": 5000
+}

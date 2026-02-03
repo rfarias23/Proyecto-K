@@ -1,0 +1,10 @@
+dash==2.15.0
+plotly==5.18.0
+pandas==2.1.4
+numpy==1.26.2
+matplotlib
+mysql-connector-python
+kaleido
+dash_table
+pymysql
+sqlalchemy
